@@ -1,6 +1,6 @@
 # MRS Ruleset Links (Always Latest)
 
-Generated at: 2026-11-29 04:49:05+00:00
+Generated at: 2026-12-06 05:01:34+00:00
 
 ```yaml
 - RULE-SET,Pinterest_domain,🚀 国外流量
